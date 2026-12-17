@@ -1,0 +1,15 @@
+export const TEAMS = [
+  'Kit Line',
+  'Forklift Operator',
+  'Order Pull',
+  'Supervisor',
+  'Kit Lead',
+  'Assistant Supervisor',
+  'Site Lead',
+  'Sales Team',
+  'Housekeeping',
+  'Receiving',
+  'Inventory Control',
+  'Warehouse Manager',
+  'Temp Employee',
+]

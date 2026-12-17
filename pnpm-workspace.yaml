@@ -1,0 +1,11 @@
+pmOnFail: ignore
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
+
+allowBuilds:
+  '@firebase/util': false
+  protobufjs: false
+overrides:
+  'jwks-rsa>jose': '4.15.9'
